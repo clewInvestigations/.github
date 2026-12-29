@@ -1,17 +1,23 @@
-![Clew Investigations. What they say. What they do. What they take.](./assets/clew.svg)
+![Clew Investigations. Who pays? Who benefits?](./assets/clew.svg)
 
-[Clew Investigations](https://clewinvestigations.com/) reports on corporate power and public resources in South Texas. We trace economic development deals through contracts, financial filings and payment records to see who benefits and who pays.
+[Clew Investigations](https://clewinvestigations.com/) is an independent reporting project in South Texas. We investigate how corporate deals shape the Rio Grande Valley, from the jobs they promise to the water they use.
 
-## 2026 project activity
+## What we plan to measure
 
-![6 commits across 5 active days, including private work. Clew has 2 public projects.](./assets/activity.svg)
+**[publicLedger](https://github.com/clewInvestigations/publicLedger) · What did each new job cost the public?**
 
-*Through December 28, 2026. Commit totals include public and private work on each project’s default branch. Days are counted in Central time.*
+First we’ll check how many jobs were already on the payroll. Then we’ll divide the incentives paid by the net gain in jobs that meet the agreement’s terms over the same period.
 
-## Public project outlines
+**[starbaseObservatory](https://github.com/clewInvestigations/starbaseObservatory) · Which flights had usable sound recordings?**
 
-**[publicLedger](https://github.com/clewInvestigations/publicLedger)** · What did the public pay per qualifying job? We plan to match employment reports with subsidy payments, tax breaks and enforcement records.
+At each monitor, we’ll measure the share of flights with usable audio when the sound should have reached that location. A missing recording can’t tell us a flight was quiet.
 
-**[starbaseObservatory](https://github.com/clewInvestigations/starbaseObservatory)** · Was it quiet, or was the monitor offline? We plan to compare flight times with sound monitor locations and recording windows.
+## Follow the thread
 
-[How we investigate](https://clewinvestigations.com/#method) · [Get updates](https://clewinvestigations.com/#library) · [Contact Clew](https://clewinvestigations.com/#contact)
+![Two public project outlines, three public records portals in our guide and six project commits.](./assets/activity.svg)
+
+Our [public records guide](https://clewinvestigations.com/#guide) points to [Cameron County tax incentives](https://www.cameroncountytx.gov/economic-development/), [federal spending](https://www.usaspending.gov/search) and [EPA compliance records](https://echo.epa.gov/facilities/facility-search).
+
+*2026 through December 28 · 5 active days, with 5 of 6 commits in December. We count commits on the default branches of public and private projects, excluding profile edits. Days use Central time.*
+
+[How we investigate](https://clewinvestigations.com/#method) · [Get updates](https://clewinvestigations.com/#updates) · [Share a public record](https://clewinvestigations.com/#clue)
