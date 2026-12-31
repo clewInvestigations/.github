@@ -18,6 +18,8 @@ At each monitor, we’ll measure the share of flights with usable audio when the
 
 Our [public records guide](https://clewinvestigations.com/#guide) points to [Cameron County tax incentives](https://www.cameroncountytx.gov/economic-development/), [federal spending](https://www.usaspending.gov/search) and [EPA compliance records](https://echo.epa.gov/facilities/facility-search).
 
-*2026 through December 28 · 5 active days, with 5 of 6 commits in December. We count commits on the default branches of public and private projects, excluding profile edits. Days use Central time.*
+*2026 through December 29 · 5 active days, with 5 of 6 commits in December. We count commits on the default branches of public and private projects, excluding profile edits. Days use Central time.*
 
 [How we investigate](https://clewinvestigations.com/#method) · [Get updates](https://clewinvestigations.com/#updates) · [Share a public record](https://clewinvestigations.com/#clue)
+
+<!-- org-activity:v1 3b348f7ca158fcc752dba69f b80ebed59d0bdb069914d273 -->
